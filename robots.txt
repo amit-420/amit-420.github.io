@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://amit-420.github.io/sitemap.xml
